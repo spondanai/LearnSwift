@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swift Learning Interface</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎯 Swift Learning Interface</h1>
+            <p>Interactive examples covering Swift fundamentals</p>
+        </header>
+
+        <nav class="topic-nav">
+            <button class="topic-btn active" data-topic="all">All Topics</button>
+            <button class="topic-btn" data-topic="variables">Variables</button>
+            <button class="topic-btn" data-topic="datatypes">Data Types</button>
+            <button class="topic-btn" data-topic="controlflow">Control Flow</button>
+            <button class="topic-btn" data-topic="functions">Functions</button>
+            <button class="topic-btn" data-topic="optionals">Optionals</button>
+            <button class="topic-btn" data-topic="classes">Classes</button>
+            <button class="topic-btn" data-topic="structs">Structs</button>
+            <button class="topic-btn" data-topic="protocols">Protocols</button>
+        </nav>
+
+        <div class="controls">
+            <button id="runBtn" class="run-btn">▶ Run Examples</button>
+            <button id="clearBtn" class="clear-btn">🗑️ Clear Output</button>
+        </div>
+
+        <div class="output-section">
+            <h2>Output Console</h2>
+            <div id="output" class="output-box">
+                <div class="placeholder">Click "Run Examples" to see the output...</div>
+            </div>
+        </div>
+
+        <div class="examples-section">
+            <h2>Code Examples</h2>
+            <div id="examples" class="examples-grid"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
